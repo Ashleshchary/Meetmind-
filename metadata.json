@@ -1,0 +1,6 @@
+{
+  "name": "MeetMind AI",
+  "description": "Meeting-to-execution workspace that turns transcripts into verified decisions, assigned tasks, conflict checks, and team digests with human approval.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
